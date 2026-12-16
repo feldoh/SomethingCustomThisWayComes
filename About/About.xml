@@ -6,7 +6,9 @@
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
-  </supportedVersions>
+  
+        <li>1.7</li>
+    </supportedVersions>
   <packageId>Taggerung.SomethingCustomThisWayComes</packageId>
   <description>A library mod which adds a configurable something wanders in incident</description>
   <url>https://steamcommunity.com/sharedfiles/filedetails/?id=2871068463</url>
@@ -19,3 +21,5 @@
     <li>Ludeon.RimWorld.Odyssey</li>
   </loadAfter>
 </ModMetaData>
+
+
